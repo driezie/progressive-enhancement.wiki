@@ -17,5 +17,6 @@ Ik heb de website getest, hieruit kwam dat mijn functionaliteit van de rating we
 ![IMG_6466](https://github.com/driezie/progressive-enhancement/assets/80174866/2e81b457-ff9c-4f86-8e7c-3e443f0b601a)
 ![IMG_6469](https://github.com/driezie/progressive-enhancement/assets/80174866/6191857d-2b7b-46e2-b4fb-c7d43e5b76c2)
 
+Samsung mobiel
 
 
