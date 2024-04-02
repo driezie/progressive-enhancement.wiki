@@ -75,88 +75,50 @@ Ik heb de html getest op arc, chrome en firefox. Deze zag er overal goed uit!
 5. CSS
 ALs basis css heb ik flex, scroll-snap-type, scroll-snap-align-center, media queries en overflow auto gebruikt. Ook heb ik @ supports gebruikt om zo de scrollbar uit te zetten op browsers die dit niet ondersteunen.
 
-```
+```css
 section {
-            display: flex;
-            overflow-x: auto;
-            scroll-snap-type: x mandatory;
-        }
-
-        article {
-            display: flex;
-            align-items: center;
-            background-color: #A675F5;
-            height: 50em;
-            scroll-snap-align: center;
-
-        }
-
-        article:nth-child(2n + 0) {
-            background-color: #66E5BF;
-        }
-
-        article:nth-child(3n + 0) {
-            background-color: #FFFC86;
-        }
-
-        blockquote {
-            font-weight: bold;
-            font-size: 3em;
-            text-align: center;
-            width: 50em;
-            position: relative;
-        }
-
-        button {
-            position: absolute;
-            height: 3em;
-            width: 8em;
-            font-size: 1em;
-            background-color: #050542;
-            color: #66E5BF;
-            border-radius: 10px;
-        }
-
-        button:first-of-type {
-            top: 47em;
-            left: 2em;
-        }
-
-        button:nth-of-type(2) {
-            right: 2em;
-            top: 47em;
-        }
+				position: relative;
+			}
+			section .carrousel {
+				display: flex;
+				overflow: auto;	
+				scroll-snap-type: x mandatory;
+				scrollbar-width: none;
+			}
 
 
-        button:focus-visible {
-            outline: 3px #050542; /* Rode omlijning bij focus */
-            outline-offset: 5px;
-        }
+			article {
+				background-color: var(--yellow);
+				padding: 3em;
+				scroll-snap-align: center;
+				width: 80vw;
+				flex-basis: 80vw 0 0;
+				flex-shrink: 0;
 
-        @supports(scrollbar-width: none) {
-            section {
-                scrollbar-width:none;
-            }
-        }
+			}
 
-        /*media queries om de carrousel responsive te maken*/
-        @media screen and (max-width: 2500px) {
-            blockquote {
-                width: 30em;
-            }
-        }
+			blockquote {
+				font-size: 3em;
+				font-style: italic;
+				font-weight: bold;
+			}
 
-        @media screen and (max-width: 1600px) {
-            blockquote {
-                width: 13em;
-            }
-        }
+			article:nth-child(2n) {
+				background-color: var(--purple);
+			}
+			article:nth-child(3n + 1) {
+				background-color: var(--green);
+			}
 
-        @media screen and (max-width: 800px) {
-            blockquote {
-                width: 8em;
-            }
-        }
+			.fdnd-nav {
+				position: absolute;
+				left: 1rem;
+				right: 1rem;
+				bottom: 1rem;
+				width: calc(100% - 2rem);
+				display: flex;
+				justify-content: space-between;
+			}
 ```
 
 6. CSS testen
